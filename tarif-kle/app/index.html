@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#00209f">
+  <title>Tarif Klè</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 0; padding: 1.5rem; max-width: 40rem; color: #1a1a1a; }
+    h1 { color: #00209f; margin-bottom: .25rem; }
+    .avert { background: #fff4e5; border-left: 4px solid #d21034; padding: .75rem 1rem; font-size: .9rem; }
+    #etat { font-size: .85rem; color: #555; }
+  </style>
+</head>
+<body>
+  <h1>Tarif Klè</h1>
+  <p>Vérifiez votre dossier d'import avant la douane.</p>
+  <p><em>Application en construction.</em></p>
+  <p class="avert">Estimation indicative, non contractuelle. Vérifiez toujours les sources officielles.</p>
+  <p id="etat"></p>
+  <script>
+    const etat = document.getElementById('etat');
+    const maj = () => { etat.textContent = navigator.onLine ? 'En ligne' : 'Hors ligne'; };
+    addEventListener('online', maj); addEventListener('offline', maj); maj();
+    if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
+  </script>
+</body>
+</html>

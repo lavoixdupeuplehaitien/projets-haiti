@@ -1,0 +1,12 @@
+{
+  "name": "Tarif Klè",
+  "short_name": "Tarif Klè",
+  "description": "Vérifiez votre dossier d'import avant la douane.",
+  "lang": "fr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#00209f",
+  "icons": []
+}
